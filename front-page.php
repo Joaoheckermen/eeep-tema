@@ -16,7 +16,7 @@ get_header();
 <section class="home-atalhos">
     <div class="container">
         <div class="atalhos-grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
-            <a href="<?php echo esc_url(get_template_directory_uri() . '/pdf/edital-2026.pdf'); ?>" target="_blank" rel="noopener" class="atalho-card">
+            <a href="<?php echo esc_url(get_template_directory_uri() . '/pdf/edital-2026-novo.pdf'); ?>" target="_blank" rel="noopener" class="atalho-card">
                 <h3>Edital 2026</h3>
                 <p>Edital de Inscrição Valmir 2026 (PDF)</p>
             </a>
@@ -102,7 +102,7 @@ get_header();
     </div>
 </section>
 
-<!--
+
 <section class="home-noticias">
     <div class="container">
         <h2 style="color: var(--azul-brasil); margin-bottom: 24px;">Últimas Notícias e Avisos</h2>
@@ -120,7 +120,7 @@ get_header();
                     <article class="noticia-card">
                         <?php if (has_post_thumbnail()) : ?>
                             <a href="<?php the_permalink(); ?>" class="noticia-img-link">
-                                <?php the_post_thumbnail('medium'); ?>
+                                <?php the_post_thumbnail('small'); ?>
                             </a>
                         <?php endif; ?>
                         <div class="noticia-body">
@@ -146,5 +146,5 @@ get_header();
         </div>
     </div>
 </section>
-            -->
+            
 <?php get_footer(); ?>

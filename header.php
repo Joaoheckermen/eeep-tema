@@ -68,8 +68,8 @@ if (!defined('ABSPATH')) exit;
             <ul id="primary-menu" class="nav-menu">
                 <li><a href="<?php echo esc_url(home_url('/')); ?>">Início</a></li>
                 <li><a href="<?php echo esc_url(home_url('/#cursos')); ?>">Cursos</a></li>
-                <li><a href="<?php echo esc_url(get_template_directory_uri() . '/pdf/edital-2026.pdf'); ?>" target="_blank" rel="noopener">Edital 2026</a></li>
-                <li><a href="<?php echo esc_url(get_template_directory_uri() . '/pdf/resultado-2025.pdf'); ?>" target="_blank" rel="noopener">Resultado 2025</a></li>
+		<li><a href="<?php echo esc_url(get_template_directory_uri() . '/pdf/EEEP_2026_EEEP_PROF_ANT_VALMIR_DA_SILVA.pdf'); ?>" target="_blank" rel="noopener">Edital 2027</a></li>
+                <li><a href="<?php echo esc_url(get_template_directory_uri() . '#'); ?>" target="_blank" rel="noopener">Resultado 2025</a></li>
                 <li><a href="<?php echo esc_url(home_url('/?eeep_pagina=sobre')); ?>">Sobre nós</a></li>
             </ul>
         </nav>
